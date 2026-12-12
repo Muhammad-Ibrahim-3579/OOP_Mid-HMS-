@@ -2,10 +2,9 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace OOP_Mid.UI
+namespace OOP_Mid.BL
 {
-    internal class MainUI
+    internal class AdminBL
     {
-
     }
 }
